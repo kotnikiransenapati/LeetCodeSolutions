@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 2 | 3 | 2 | 7 |
+| 2 | 4 | 2 | 8 |
 <!-- stats:end -->
 
 ## Problems
@@ -14,6 +14,7 @@ My solutions to LeetCode problems.
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | Array, Math, Design, Data Stream, Prefix Sum | [Python3](Medium/1352-product-of-the-last-k-numbers/solution.py) |
+| 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | Array, Hash Table, Design | [Python3](Medium/1357-apply-discount-every-n-orders/solution.py) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union-Find, Graph Theory | [Python3](Hard/2076-process-restricted-friend-requests/solution.py) |
 | 3360 | [Stone Removal Game](https://leetcode.com/problems/stone-removal-game/) | Easy | Math, Simulation | [Python3](Easy/3360-stone-removal-game/solution.py) |
 | 3411 | [Maximum Subarray With Equal Products](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | Array, Math, Sliding Window, Enumeration, Number Theory | [Python3](Easy/3411-maximum-subarray-with-equal-products/solution.py) |
