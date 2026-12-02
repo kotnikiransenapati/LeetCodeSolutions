@@ -5,7 +5,7 @@ My solutions to LeetCode problems.
 <!-- stats:start -->
 | Easy | Medium | Hard | Total |
 |:---:|:---:|:---:|:---:|
-| 2 | 5 | 2 | 9 |
+| 2 | 6 | 2 | 10 |
 <!-- stats:end -->
 
 ## Problems
@@ -14,6 +14,7 @@ My solutions to LeetCode problems.
 | # | Title | Difficulty | Topics | Solution |
 |---|---|---|---|---|
 | 1201 | [Ugly Number III](https://leetcode.com/problems/ugly-number-iii/) | Medium | Math, Binary Search, Combinatorics, Number Theory, Least Common Multiple, Euclidean Algorithm, Greatest Common Divisor, Inclusion-Exclusion Principle | [Python3](Medium/1201-ugly-number-iii/solution.py) |
+| 1202 | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | Medium | Array, Hash Table, String, Depth-First Search, Breadth-First Search, Union-Find, Sorting | [Python3](Medium/1202-smallest-string-with-swaps/solution.py) |
 | 1352 | [Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/) | Medium | Array, Math, Design, Data Stream, Prefix Sum | [Python3](Medium/1352-product-of-the-last-k-numbers/solution.py) |
 | 1357 | [Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/) | Medium | Array, Hash Table, Design | [Python3](Medium/1357-apply-discount-every-n-orders/solution.py) |
 | 2076 | [Process Restricted Friend Requests](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | Union-Find, Graph Theory | [Python3](Hard/2076-process-restricted-friend-requests/solution.py) |
